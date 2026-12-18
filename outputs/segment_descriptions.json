@@ -1,0 +1,52 @@
+{
+  "0": {
+    "name": "Segment 0: High-credit-limit customers",
+    "short": "High-credit-limit",
+    "text": "1,079 customers (12.1% of the dataset). Averages - balance 3,912.4 (all customers: 1,564.5); purchases 2,167.2 (all customers: 1,003.2); payments 4,833.0 (all customers: 1,733.1); cash advance 3,104.2 (all customers: 978.9). Notably HIGHER than the average customer: credit limit (8,941.9 vs 4,494.3), balance (3,912.4 vs 1,564.5), payments (4,833.0 vs 1,733.1). Notably LOWER than the average customer: purchases installments frequency (0.26 vs 0.36).",
+    "high": [
+      "CREDIT_LIMIT",
+      "BALANCE",
+      "PAYMENTS"
+    ],
+    "low": [
+      "PURCHASES_INSTALLMENTS_FREQUENCY"
+    ]
+  },
+  "1": {
+    "name": "Segment 1: Frequent-purchase customers",
+    "short": "Frequent-purchase",
+    "text": "3,280 customers (36.6% of the dataset). Averages - balance 822.5 (all customers: 1,564.5); purchases 982.1 (all customers: 1,003.2); payments 1,012.7 (all customers: 1,733.1); cash advance 258.9 (all customers: 978.9). Notably HIGHER than the average customer: purchases frequency (0.81 vs 0.49), purchases installments frequency (0.67 vs 0.36), balance frequency (0.96 vs 0.88). Notably LOWER than the average customer: balance (822.5 vs 1,564.5), cash advance frequency (0.06 vs 0.14), cash advance (258.9 vs 978.9).",
+    "high": [
+      "PURCHASES_FREQUENCY",
+      "PURCHASES_INSTALLMENTS_FREQUENCY",
+      "BALANCE_FREQUENCY"
+    ],
+    "low": [
+      "BALANCE",
+      "CASH_ADVANCE_FREQUENCY",
+      "CASH_ADVANCE"
+    ]
+  },
+  "2": {
+    "name": "Segment 2: High-payment customers",
+    "short": "High-payment",
+    "text": "48 customers (0.5% of the dataset). Averages - balance 6,537.6 (all customers: 1,564.5); purchases 14,702.3 (all customers: 1,003.2); payments 22,537.9 (all customers: 1,733.1); cash advance 7,773.7 (all customers: 978.9). Notably HIGHER than the average customer: payments (22,537.9 vs 1,733.1), oneoff purchases (11,589.5 vs 592.4), purchases (14,702.3 vs 1,003.2).",
+    "high": [
+      "PAYMENTS",
+      "ONEOFF_PURCHASES",
+      "PURCHASES"
+    ],
+    "low": []
+  },
+  "3": {
+    "name": "Segment 3: Low-activity customers",
+    "short": "Low-activity",
+    "text": "4,543 customers (50.8% of the dataset). Averages - balance 1,490.0 (all customers: 1,564.5); purchases 597.3 (all customers: 1,003.2); payments 1,297.2 (all customers: 1,733.1); cash advance 922.1 (all customers: 978.9). Notably LOWER than the average customer: purchases frequency (0.28 vs 0.49), purchases installments frequency (0.16 vs 0.36), purchases trx (8.3 vs 14.7).",
+    "high": [],
+    "low": [
+      "PURCHASES_FREQUENCY",
+      "PURCHASES_INSTALLMENTS_FREQUENCY",
+      "PURCHASES_TRX"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "raw_shape": [
+    8950,
+    18
+  ],
+  "raw_columns": [
+    "CUST_ID",
+    "BALANCE",
+    "BALANCE_FREQUENCY",
+    "PURCHASES",
+    "ONEOFF_PURCHASES",
+    "INSTALLMENTS_PURCHASES",
+    "CASH_ADVANCE",
+    "PURCHASES_FREQUENCY",
+    "ONEOFF_PURCHASES_FREQUENCY",
+    "PURCHASES_INSTALLMENTS_FREQUENCY",
+    "CASH_ADVANCE_FREQUENCY",
+    "CASH_ADVANCE_TRX",
+    "PURCHASES_TRX",
+    "CREDIT_LIMIT",
+    "PAYMENTS",
+    "MINIMUM_PAYMENTS",
+    "PRC_FULL_PAYMENT",
+    "TENURE"
+  ],
+  "duplicates_removed": 0,
+  "after_dedup_shape": [
+    8950,
+    18
+  ],
+  "id_column_removed": true,
+  "clean_shape": [
+    8950,
+    17
+  ],
+  "missing_per_column": {
+    "BALANCE": 0,
+    "BALANCE_FREQUENCY": 0,
+    "PURCHASES": 0,
+    "ONEOFF_PURCHASES": 0,
+    "INSTALLMENTS_PURCHASES": 0,
+    "CASH_ADVANCE": 0,
+    "PURCHASES_FREQUENCY": 0,
+    "ONEOFF_PURCHASES_FREQUENCY": 0,
+    "PURCHASES_INSTALLMENTS_FREQUENCY": 0,
+    "CASH_ADVANCE_FREQUENCY": 0,
+    "CASH_ADVANCE_TRX": 0,
+    "PURCHASES_TRX": 0,
+    "CREDIT_LIMIT": 1,
+    "PAYMENTS": 0,
+    "MINIMUM_PAYMENTS": 313,
+    "PRC_FULL_PAYMENT": 0,
+    "TENURE": 0
+  },
+  "total_missing": 314,
+  "extra_columns_ignored": [],
+  "train_size": 7160,
+  "test_size": 1790
+}

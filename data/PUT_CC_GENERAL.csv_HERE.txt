@@ -1,0 +1,2 @@
+Download "CC GENERAL.csv" from https://www.kaggle.com/datasets/arjunbhasin2013/ccdata
+and copy it into this folder (data). Keep the file name: CC GENERAL.csv
